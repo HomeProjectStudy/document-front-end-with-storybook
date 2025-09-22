@@ -1,69 +1,70 @@
-# React + TypeScript + Vite
+import { Meta, Story, Preview } from '@storybook/addon-docs';
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<Meta title="README" />
 
-Currently, two official plugins are available:
+# 📚 Document Front-End with Storybook
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Este repositório foi criado com o objetivo de **aprender e praticar documentação de componentes front-end** utilizando:
 
-## Expanding the ESLint configuration
+- ⚡ [Vite](https://vitejs.dev/) — bundler rápido e simples
+- 🎨 [TailwindCSS](https://tailwindcss.com/) — utilitário CSS para estilização
+- 🧩 [shadcn/ui](https://ui.shadcn.com/) — biblioteca de componentes acessíveis e estilizados
+- 📖 [Storybook](https://storybook.js.org/) — ambiente de documentação e desenvolvimento isolado de componentes
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🚀 Como iniciar o projeto
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Clone o repositório e entre na pasta:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/HomeProjectStudy/document-front-end-with-storybook.git
+cd document-front-end-with-storybook
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+```bash
+npm install
+# ou
+yarn install
+# ou
+pnpm install
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+
+Rode o projeto com Vite:
+
+```bash
+npm run dev
+
+```
+
+Abra o Storybook:
+
+```bash
+npm run storybook
+
+```
+
+### 📂 Estrutura do Projeto
+
+```bash
+  .
+├── src/              # Código-fonte dos componentes
+│   ├── components/   # Componentes reutilizáveis
+│   ├── stories/      # Histórias do Storybook
+│   └── styles/       # Estilos globais
+├── .storybook/       # Configuração do Storybook
+├── package.json
+└── README.mdx
+
+```
+
+# 🎯 Objetivo
+
+Este repositório serve como laboratório de aprendizado, explorando:
+
+Como documentar componentes de UI com Storybook
+
+Como integrar TailwindCSS + shadcn para estilização e consistência
+
+Como usar MDX para documentação interativa
